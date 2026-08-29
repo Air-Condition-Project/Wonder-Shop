@@ -1,0 +1,29 @@
+{
+  "name": "wonder-shop-froza",
+  "version": "1.0.0",
+  "description": "Wonder Shop - Organic Market with Froza Affiliate Products",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "scrape": "node server/scraper.js"
+  },
+  "keywords": ["ecommerce", "affiliate", "froza", "marketplace"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.0"
+  }
+}
